@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Neelakandamoorthy | UI UX Designer</title>
+
+<style>
+
+/* FONT */
+
+body{
+
+margin:0;
+background:#fff;
+color:#000;
+font-family:"Helvetica Neue", Helvetica, Arial, sans-serif;
+overflow-x:hidden;
+
+}
+
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+width:100%;
+padding:30px 60px;
+display:flex;
+justify-content:space-between;
+z-index:1000;
+
+}
+
+.logo{
+
+font-size:22px;
+font-weight:600;
+letter-spacing:1px;
+
+}
+
+
+nav ul{
+
+display:flex;
+gap:40px;
+list-style:none;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:black;
+font-size:16px;
+position:relative;
+
+}
+
+nav a::after{
+
+content:'';
+position:absolute;
+bottom:-5px;
+left:0;
+width:0;
+height:1px;
+background:black;
+transition:0.4s;
+
+}
+
+nav a:hover::after{
+
+width:100%;
+
+}
+
+
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+position:relative;
+display:flex;
+align-items:center;
+padding-left:60px;
+
+}
+
+
+/* VIDEO BACKGROUND */
+
+.hero video{
+
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+filter:grayscale(100%) contrast(120%);
+
+}
+
+
+/* HERO TEXT */
+
+.hero-content{
+
+max-width:800px;
+
+}
+
+.hero h1{
+
+font-size:110px;
+line-height:110px;
+margin:0;
+animation:fadeUp 1s ease;
+
+}
+
+.hero p{
+
+font-size:24px;
+margin-top:20px;
+animation:fadeUp 1.5s ease;
+
+}
+
+
+
+.button{
+
+margin-top:40px;
+display:inline-block;
+padding:15px 40px;
+border:1px solid black;
+cursor:pointer;
+transition:0.4s;
+
+}
+
+.button:hover{
+
+background:black;
+color:white;
+
+}
+
+
+
+
+/* SECTION */
+
+section{
+
+padding:160px 60px;
+
+}
+
+.title{
+
+font-size:70px;
+margin-bottom:60px;
+
+}
+
+
+
+
+/* ABOUT */
+
+.about{
+
+font-size:22px;
+max-width:700px;
+line-height:38px;
+
+}
+
+
+
+/* PROJECT */
+
+.project{
+
+margin-bottom:120px;
+cursor:pointer;
+
+}
+
+.project img,
+.project video{
+
+width:100%;
+transition:0.6s;
+
+}
+
+
+.project:hover img,
+.project:hover video{
+
+transform:scale(1.04);
+
+}
+
+
+.project-title{
+
+font-size:30px;
+margin-top:20px;
+
+}
+
+
+
+
+/* CONTACT */
+
+input, textarea{
+
+width:100%;
+padding:20px;
+border:1px solid black;
+margin-bottom:20px;
+font-size:18px;
+font-family:"Helvetica Neue";
+
+}
+
+button{
+
+padding:15px 40px;
+border:1px solid black;
+background:none;
+cursor:pointer;
+font-size:16px;
+
+}
+
+button:hover{
+
+background:black;
+color:white;
+
+}
+
+
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero{
+
+padding-left:20px;
+
+}
+
+.hero h1{
+
+font-size:50px;
+line-height:60px;
+
+}
+
+.title{
+
+font-size:40px;
+
+}
+
+section{
+
+padding:100px 20px;
+
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+
+
+<nav>
+
+<div class="logo">
+
+Neelakandamoorthy
+
+</div>
+
+
+<ul>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#projects">Projects</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+
+<!-- ADD YOUR VIDEO HERE -->
+
+<video autoplay muted loop>
+
+<source src="your-video.mp4" type="video/mp4">
+
+</video>
+
+
+<div class="hero-content">
+
+<h1>
+
+UI UX<br>Designer
+
+</h1>
+
+
+<p>
+
+Crafting Premium Digital Experiences
+
+</p>
+
+
+<div class="button" onclick="scrollProject()">
+
+View Projects
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="title">
+
+About
+
+</div>
+
+
+<div class="about">
+
+EDIT THIS →
+
+I am a UI UX Designer passionate about creating meaningful and premium digital experiences.
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<div class="title">
+
+Projects
+
+</div>
+
+
+
+<!-- PROJECT IMAGE -->
+
+<div class="project">
+
+<img src="your-image.jpg">
+
+<div class="project-title">
+
+Project Name
+
+</div>
+
+</div>
+
+
+
+<!-- PROJECT VIDEO -->
+
+<div class="project">
+
+<video autoplay muted loop>
+
+<source src="your-project-video.mp4">
+
+</video>
+
+<div class="project-title">
+
+Project Name
+
+</div>
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+
+<div class="title">
+
+Contact
+
+</div>
+
+
+<input placeholder="Your Name">
+
+<input placeholder="Email">
+
+<textarea placeholder="Message"></textarea>
+
+<button>
+
+Send Message
+
+</button>
+
+
+</section>
+
+
+
+
+<script>
+
+function scrollProject(){
+
+document.getElementById("projects").scrollIntoView({
+
+behavior:"smooth"
+
+})
+
+}
+
+</script>
+
+
+
+</body>
+</html>
